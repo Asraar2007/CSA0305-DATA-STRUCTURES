@@ -1,0 +1,54 @@
+== Task 1: 1-D array operations ==
+initial waiting list: 11 12 13 14 15
+insert 99 at position 0: shifts=5
+insert 77 at position 3: shifts=3
+delete position 0: shifts=6
+linear search for 14: index=4 comparisons=5
+linear search for 500: index=-1 comparisons=6
+reverse: swaps=3 list: 15 14 13 77 12 11
+
+== Task 2: seat matrix (from seats.txt) ==
+row 0 total 3
+row 1 total 3
+row 2 total 4
+row 3 total 3
+col 0 total 2
+col 1 total 2
+col 2 total 3
+col 3 total 2
+col 4 total 2
+col 5 total 2
+transpose (C rows of R values):
+1 0 1 0 
+0 1 1 0 
+1 1 0 1 
+1 0 0 1 
+0 0 1 1 
+0 1 1 0 
+
+== Task 3: address formulas vs pointer arithmetic ==
+all 48 cells: formula offset == pointer offset: TRUE
+
+== Task 6: hand-solved cases, checked by code ==
+A[-5..10][3..20] A[2][7] base 1000, 4 bytes: row-major=1520 column-major=1284
+A[0..3][0..4][0..5] A[2][3][4] base 500, 2 bytes: row-major=664
+
+== Task 4: triplet form, transpose, back to full ==
+triplets (row,col,val): (0,2,7) (1,4,9) (3,0,4)
+transpose: (2,0,7) (4,1,9) (0,3,4)
+full matrix 4x5 from triplets:
+  0  0  7  0  0
+  0  0  0  0  9
+  0  0  0  0  0
+  4  0  0  0  0
+
+== Task 11: row order vs column order on 4096 x 4096 int array (5 runs) ==
+row order mean_s=0.0070  column order mean_s=0.1164  ratio=16.66
+
+== Task 12: 100 x 100 grid, full (int) vs triplet (12 bytes per non-zero) ==
+density    1% t=  100 full= 40000 triplet=  1200 smaller=triplet
+density    5% t=  500 full= 40000 triplet=  6000 smaller=triplet
+density   10% t= 1000 full= 40000 triplet= 12000 smaller=triplet
+density   30% t= 3000 full= 40000 triplet= 36000 smaller=triplet
+density   40% t= 4000 full= 40000 triplet= 48000 smaller=full
+break-even: triplet smaller when 12t < 40000, i.e. t < 3333 (about 33.3%)

@@ -1,0 +1,22 @@
+
+=================================================================
+==595==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 24 byte(s) in 1 object(s) allocated from:
+    #0 0x7f0f480fd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x55a1cfbbb982 in st_create /home/claude/CSA03-Assignment1/q3-text-editor-stack/stack.c:5
+    #2 0x55a1cfbbb4e5 in main /home/claude/CSA03-Assignment1/q3-text-editor-stack/main_nodestroy.c:8
+    #3 0x7f0f47c2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 36332baa6d9a6dea0fc8a69c4fabb902da2741ed)
+    #4 0x7f0f47c2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 36332baa6d9a6dea0fc8a69c4fabb902da2741ed)
+    #5 0x55a1cfbbb2e4 in _start (/home/claude/CSA03-Assignment1/q3-text-editor-stack/main_leak+0x12e4) (BuildId: 2dd1dcd6b7fd1e3d7cc15ef870795170aa8beeff)
+
+Indirect leak of 8192 byte(s) in 1 object(s) allocated from:
+    #0 0x7f0f480fc778 in realloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:85
+    #1 0x55a1cfbbbb6d in st_push /home/claude/CSA03-Assignment1/q3-text-editor-stack/stack.c:14
+    #2 0x55a1cfbbb6d3 in main /home/claude/CSA03-Assignment1/q3-text-editor-stack/main_nodestroy.c:18
+    #3 0x7f0f47c2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 36332baa6d9a6dea0fc8a69c4fabb902da2741ed)
+    #4 0x7f0f47c2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 36332baa6d9a6dea0fc8a69c4fabb902da2741ed)
+    #5 0x55a1cfbbb2e4 in _start (/home/claude/CSA03-Assignment1/q3-text-editor-stack/main_leak+0x12e4) (BuildId: 2dd1dcd6b7fd1e3d7cc15ef870795170aa8beeff)
+
+SUMMARY: AddressSanitizer: 8216 byte(s) leaked in 2 allocation(s).
+exit=1

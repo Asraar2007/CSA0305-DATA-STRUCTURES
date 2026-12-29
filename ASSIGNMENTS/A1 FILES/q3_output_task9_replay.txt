@@ -1,0 +1,12 @@
+after  1000 actions: size= 226 top=594
+after  2000 actions: size= 363 top=824
+after  3000 actions: size= 500 top=661
+after  4000 actions: size= 617 top=195
+after  5000 actions: size= 742 top=873
+after  6000 actions: size= 797 top=362
+after  7000 actions: size= 984 top=187
+after  8000 actions: size=1106 top=60
+after  9000 actions: size=1175 top=386
+after 10000 actions: size=1336 top=107
+SUMMARY pushes=7530 successful_pops=6194 final_size=1336
+CHECK final_size == pushes - successful_pops: TRUE

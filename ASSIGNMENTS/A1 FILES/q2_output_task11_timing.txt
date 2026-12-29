@@ -1,0 +1,4 @@
+BENCH impl=array pairs=100000 runs=5 mean_s=0.0004
+BENCH impl=array pairs=1000000 runs=5 mean_s=0.0042
+BENCH impl=list pairs=100000 runs=5 mean_s=0.0011
+BENCH impl=list pairs=1000000 runs=5 mean_s=0.0107

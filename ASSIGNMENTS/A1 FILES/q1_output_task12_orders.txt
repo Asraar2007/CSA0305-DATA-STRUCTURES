@@ -1,0 +1,4 @@
+order A (id,name,meal,qty,rate): sizeof=44 padding=1
+order B (id,qty,rate,name,meal): sizeof=44 padding=1
+order C (name,meal,id,qty,rate): sizeof=44 padding=1
+offsets C: name=0 meal=30 id=32 qty=36 rate=40

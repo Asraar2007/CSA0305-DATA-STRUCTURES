@@ -1,0 +1,2 @@
+array: elements=4000 header=12 total=4012
+list : nodes=16000 (sizeof Node=16) header=24 total=16024

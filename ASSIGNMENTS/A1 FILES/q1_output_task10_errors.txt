@@ -1,0 +1,23 @@
+line 2: malformed (fields=4)
+line 3: quantity must be > 0
+line 4: negative rate
+line 5: name too long
+line 6: bad meal code
+records read=2 rejected=5
+== Task 2: raw records (data) ==
+ID     NAME                           MEAL QTY  RATE    
+201    Test1                          B    1       40.00
+207    Good                           L    2       55.00
+
+== Task 2: bill per student (information) ==
+student 201 total 40.00
+student 207 total 110.00
+highest bill: student 207 with 110.00
+
+== Task 3: parallel arrays give the same result ==
+highest bill (parallel): student 207 with 110.00
+
+== Task 4: sizes and offsets ==
+sizeof char=1 int=4 float=4 double=8 MealRecord=44
+offsetof id=0 name=4 meal=34 qty=36 rate=40
+storage: array of structs=88 bytes, parallel arrays (id,qty,rate)=24 bytes for 2 records

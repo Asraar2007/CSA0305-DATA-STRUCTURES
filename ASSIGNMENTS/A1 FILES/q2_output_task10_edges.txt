@@ -1,0 +1,42 @@
+== CAP=5 array
+dequeue on empty: EMPTY
+front on empty: EMPTY
+enqueue on full (CAP=5): FULL
+state after fill: front=0 rear=0 size=5
+wrap-around after 5 dequeues: front=0 rear=0 size=5
+first value now 100
+== CAP=5 list
+dequeue on empty: EMPTY
+front on empty: EMPTY
+enqueue on full (CAP=5): FULL
+state after fill: front=0 rear=0 size=5
+wrap-around after 5 dequeues: front=0 rear=0 size=5
+first value now 100
+== CAP=1 array
+dequeue on empty: EMPTY
+front on empty: EMPTY
+enqueue on full (CAP=1): FULL
+state after fill: front=0 rear=0 size=1
+wrap-around after 1 dequeues: front=0 rear=0 size=1
+first value now 100
+== CAP=1 list
+dequeue on empty: EMPTY
+front on empty: EMPTY
+enqueue on full (CAP=1): FULL
+state after fill: front=0 rear=0 size=1
+wrap-around after 1 dequeues: front=0 rear=0 size=1
+first value now 100
+== CAP=2 array
+dequeue on empty: EMPTY
+front on empty: EMPTY
+enqueue on full (CAP=2): FULL
+state after fill: front=0 rear=0 size=2
+wrap-around after 2 dequeues: front=0 rear=0 size=2
+first value now 100
+== CAP=2 list
+dequeue on empty: EMPTY
+front on empty: EMPTY
+enqueue on full (CAP=2): FULL
+state after fill: front=0 rear=0 size=2
+wrap-around after 2 dequeues: front=0 rear=0 size=2
+first value now 100

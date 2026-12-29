@@ -1,0 +1,13 @@
+== Task 11: recursive sum at -O0 (stack limit 8192 KB) ==
+sum_rec n=10000 -O0 exit=0 result=50005000
+sum_rec n=100000 -O0 exit=0 result=5000050000
+sum_rec n=500000 -O0 exit=139 result=
+sum_rec n=1000000 -O0 exit=139 result=
+sum_tail n=10000 O0 exit=0 result=50005000
+sum_tail n=100000 O0 exit=0 result=5000050000
+sum_tail n=500000 O0 exit=139 result=
+sum_tail n=1000000 O0 exit=139 result=
+sum_tail n=10000 O2 exit=0 result=50005000
+sum_tail n=100000 O2 exit=0 result=5000050000
+sum_tail n=500000 O2 exit=0 result=125000250000
+sum_tail n=1000000 O2 exit=0 result=500000500000

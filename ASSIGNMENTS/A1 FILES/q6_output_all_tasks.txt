@@ -1,0 +1,55 @@
+== Task 1 ==
+fact(5)=120 fact(0)=1 fact(1)=1
+gcd(48,18)=6 gcd(0,5)=5 gcd(0,0)=0
+power(2,10)=1024 power(2,-3)=0.125 power(2,0)=1
+bsearch 23 -> 5, absent 40 -> -1, empty array -> -1
+
+== Task 2 and 9: Fibonacci (calls, value) ==
+n=10 plain: value=55 calls=177 | memo: value=55 calls=19 | iter: value=55 steps=10
+n=20 plain: value=6765 calls=21891 | memo: value=6765 calls=39 | iter: value=6765 steps=20
+n=30 plain: value=832040 calls=2692537 | memo: value=832040 calls=59 | iter: value=832040 steps=30
+n=35 plain: value=9227465 calls=29860703 | memo: value=9227465 calls=69 | iter: value=9227465 steps=35
+
+== Task 3: Hanoi, print moves for n=3 ==
+  move disk 1 from A to C
+  move disk 2 from A to B
+  move disk 1 from C to B
+  move disk 3 from A to C
+  move disk 1 from B to A
+  move disk 2 from B to C
+  move disk 1 from A to C
+moves=7
+
+== Task 10: Hanoi move count for n = 1..20 (no printing) ==
+n= 1 moves=1 2^n-1=1 OK
+n= 2 moves=3 2^n-1=3 OK
+n= 3 moves=7 2^n-1=7 OK
+n= 4 moves=15 2^n-1=15 OK
+n= 5 moves=31 2^n-1=31 OK
+n= 6 moves=63 2^n-1=63 OK
+n= 7 moves=127 2^n-1=127 OK
+n= 8 moves=255 2^n-1=255 OK
+n= 9 moves=511 2^n-1=511 OK
+n=10 moves=1023 2^n-1=1023 OK
+n=11 moves=2047 2^n-1=2047 OK
+n=12 moves=4095 2^n-1=4095 OK
+n=13 moves=8191 2^n-1=8191 OK
+n=14 moves=16383 2^n-1=16383 OK
+n=15 moves=32767 2^n-1=32767 OK
+n=16 moves=65535 2^n-1=65535 OK
+n=17 moves=131071 2^n-1=131071 OK
+n=18 moves=262143 2^n-1=262143 OK
+n=19 moves=524287 2^n-1=524287 OK
+n=20 moves=1048575 2^n-1=1048575 OK
+
+== Task 4: tail-recursive factorial and loop ==
+n=1 tail=1 loop=1
+n=2 tail=2 loop=2
+n=3 tail=6 loop=6
+n=4 tail=24 loop=24
+n=5 tail=120 loop=120
+n=6 tail=720 loop=720
+
+== Task 12: edge cases ==
+fact(20)=2432902008176640000
+fact(21)=-4249290049419214848 (overflows signed 64-bit; true value 51090942171709440000)

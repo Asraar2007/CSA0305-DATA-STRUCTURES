@@ -1,0 +1,14 @@
+records read=0 rejected=0
+== Task 2: raw records (data) ==
+ID     NAME                           MEAL QTY  RATE    
+
+== Task 2: bill per student (information) ==
+highest bill: student 0 with 0.00
+
+== Task 3: parallel arrays give the same result ==
+highest bill (parallel): student 0 with 0.00
+
+== Task 4: sizes and offsets ==
+sizeof char=1 int=4 float=4 double=8 MealRecord=44
+offsetof id=0 name=4 meal=34 qty=36 rate=40
+storage: array of structs=0 bytes, parallel arrays (id,qty,rate)=0 bytes for 0 records

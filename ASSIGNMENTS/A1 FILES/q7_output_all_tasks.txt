@@ -1,0 +1,30 @@
+== Task 2: frequency counts of four fragments ==
+n=  10 (a)=10 (b)=100 (c)=4 (d)=55
+n= 100 (a)=100 (b)=10000 (c)=7 (d)=5050
+n=1000 (a)=1000 (b)=1000000 (c)=10 (d)=500500
+
+== Task 9: measured comparisons (worst = absent key or reverse-sorted input) ==
+n=   10 linear worst=10 binary worst=3 insertion(reverse)=45 selection=45
+          insertion(sorted best)=9 linear best=1 binary best=3
+n=  100 linear worst=100 binary worst=6 insertion(reverse)=4950 selection=4950
+          insertion(sorted best)=99 linear best=1 binary best=6
+n= 1000 linear worst=1000 binary worst=9 insertion(reverse)=499500 selection=499500
+          insertion(sorted best)=999 linear best=1 binary best=9
+n=10000 linear worst=10000 binary worst=13 insertion(reverse)=49995000 selection=49995000
+          insertion(sorted best)=9999 linear best=1 binary best=13
+
+== Task 10: insertion vs selection on random input (5 runs each) ==
+n=  5000 insertion mean_s=0.0025  selection mean_s=0.0079
+n= 10000 insertion mean_s=0.0100  selection mean_s=0.0317
+n= 20000 insertion mean_s=0.0396  selection mean_s=0.1264
+n= 40000 insertion mean_s=0.1575  selection mean_s=0.5056
+
+== Task 11: doubling ratios T(2n)/T(n) (time averaged over repeats) ==
+linear search (expected ~2)    T(2n)/T(n) = 1.98
+binary search (expected ~1)    T(2n)/T(n) = 1.25
+insertion sort (expected ~4)   T(2n)/T(n) = 3.98
+
+== Task 12: n = 50000 records, Q = 20000 lookups ==
+(a) linear search each time:  time_s=0.1285 comparisons=492045541
+(b) insertion sort once + binary: time_s=0.2467 comparisons=625391963
+(c) qsort once + binary:      time_s=0.0058 comparisons(lookups only)=292679
